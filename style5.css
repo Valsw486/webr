@@ -1,0 +1,36 @@
+.card{
+
+      width: 400px;
+      height: 450px;
+      background-color: aqua;
+      border-radius: 20px;
+
+
+/* Фото увеличивается при наведении */
+img {
+    position: relative;
+    left: 20%;
+    border-radius: 20px;
+    transition: transform 0.5s;
+}
+
+.photo img:hover {
+    transform: scale(1.2);
+}
+
+/* Ссылки */
+a:link {
+    color: deeppink;
+}
+
+a:visited {
+    color: olivedrab;
+}
+
+a:hover {
+    color: red;
+}
+
+a:active {
+    color: royalblue;
+}

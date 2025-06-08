@@ -1,0 +1,10 @@
+.change-color-link {
+  color: blue;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Меняем цвет, когда чекбокс отмечен */
+#colorToggle:checked + label.change-color-link {
+  color: red;
+}
