@@ -65,6 +65,8 @@
             font-size: 1.1rem;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             box-shadow: 0 4px 15px rgba(229, 46, 113, 0.4);
+            border: none;
+            cursor: pointer;
         }
 
         .btn:hover {
@@ -96,12 +98,38 @@
     <div class="container">
         <h1>Добро пожаловать!</h1>
         <p>Этот проект был успешно развернут на платформе Vercel в рамках выполнения домашнего задания. Здесь собраны мои наработки.</p>
+        
+        <!-- Старая кнопка -->
         <a href="2.html" class="btn">Перейти к странице с Гарри Поттером 🧙‍♂️</a>
+        
+        <br><br><br>
+        
+        <!-- НОВАЯ ФУНКЦИЯ: Кнопка AI -->
+        <button id="ai-btn" class="btn" style="background: linear-gradient(90deg, #2c5364, #0f2027); border: 1px solid #ff8a00;">Спросить у AI-Шляпы 🎩</button>
+        <p id="ai-response" style="margin-top: 20px; font-weight: bold; color: #ff8a00; font-size: 1.2rem; display: none;"></p>
     </div>
 
     <div class="footer">
         © 2026 Учебный проект. Деплой через Vercel CLI.
     </div>
 
+    <!-- НОВАЯ ФУНКЦИЯ: Логика AI -->
+    <script>
+        const predictions = [
+            "Сегодня твой код скомпилируется с первого раза!",
+            "Осторожно: в твоем будущем вижу баг, который будешь искать 3 часа.",
+            "Тебя ждет успешный Pull Request и одобрение преподавателя!",
+            "Не забудь сделать git commit перед закрытием ноутбука.",
+            "Vercel сегодня на твоей стороне. Деплой пройдет гладко.",
+            "Я вижу... ты станешь Senior-разработчиком!"
+        ];
+
+        document.getElementById('ai-btn').addEventListener('click', function() {
+            const randomIndex = Math.floor(Math.random() * predictions.length);
+            const responseElement = document.getElementById('ai-response');
+            responseElement.innerText = predictions[randomIndex];
+            responseElement.style.display = 'block';
+        });
+    </script>
 </body>
 </html>
